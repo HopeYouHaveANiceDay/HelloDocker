@@ -1,8 +1,8 @@
-# HelloDocker
 practice basic docker function
 
-
-
+References
+https://youtu.be/Ozb9mZg7MVM?si=5IsmjRPrbtUY5gCz 
+https://youtu.be/-Ei4HQQIxS4?si=KctWJTVlMnQ-Hfn2 
 
 
 #node index.js
