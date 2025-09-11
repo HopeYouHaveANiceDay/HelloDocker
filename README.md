@@ -14,3 +14,6 @@ https://youtu.be/-Ei4HQQIxS4?si=KctWJTVlMnQ-Hfn2
 #git remote -v
 #git push origin main 
 #docker run hello-docker
+
+Publish a docker container to GitHub:
+docker login ghcr.io
